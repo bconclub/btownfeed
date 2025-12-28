@@ -1,0 +1,80 @@
+[
+  {
+    "id": "jawan-2023",
+    "slug": "jawan-2023",
+    "title": "Jawan",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": ["Action", "Thriller"],
+    "rating": 7.2,
+    "synopsis": "A high-octane action thriller which outlines the emotional journey of a man who is set to rectify the wrongs in the society.",
+    "director": "Atlee",
+    "cast": [
+      {"name": "Shah Rukh Khan", "role": "Azad Rathore / Vikram Rathore"},
+      {"name": "Nayanthara", "role": "Narmada"},
+      {"name": "Vijay Sethupathi", "role": "Kalee"}
+    ],
+    "boxOffice": {
+      "domestic": 640.25,
+      "overseas": 408.00,
+      "total": 1048.25,
+      "currency": "INR Crores",
+      "lastUpdated": "2023-10-15",
+      "source": "Trade Reports"
+    },
+    "poster": "/placeholder-poster.jpg",
+    "releaseDate": "2023-09-07"
+  },
+  {
+    "id": "pathaan-2023",
+    "slug": "pathaan-2023",
+    "title": "Pathaan",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": ["Action", "Thriller"],
+    "rating": 6.8,
+    "synopsis": "An Indian spy takes on the leader of a group of mercenaries who have nefarious plans to target his homeland.",
+    "director": "Siddharth Anand",
+    "cast": [
+      {"name": "Shah Rukh Khan", "role": "Pathaan"},
+      {"name": "Deepika Padukone", "role": "Rubina"},
+      {"name": "John Abraham", "role": "Jim"}
+    ],
+    "boxOffice": {
+      "domestic": 543.00,
+      "overseas": 512.00,
+      "total": 1055.00,
+      "currency": "INR Crores",
+      "lastUpdated": "2023-03-15",
+      "source": "Trade Reports"
+    },
+    "poster": "/placeholder-poster.jpg",
+    "releaseDate": "2023-01-25"
+  },
+  {
+    "id": "animal-2023",
+    "slug": "animal-2023",
+    "title": "Animal",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": ["Action", "Drama", "Thriller"],
+    "rating": 6.1,
+    "synopsis": "The son of a wealthy businessman seeks revenge after his father is attacked.",
+    "director": "Sandeep Reddy Vanga",
+    "cast": [
+      {"name": "Ranbir Kapoor", "role": "Ranvijay Singh"},
+      {"name": "Rashmika Mandanna", "role": "Geetanjali"},
+      {"name": "Bobby Deol", "role": "Abrar Haque"}
+    ],
+    "boxOffice": {
+      "domestic": 554.00,
+      "overseas": 363.00,
+      "total": 917.00,
+      "currency": "INR Crores",
+      "lastUpdated": "2024-01-05",
+      "source": "Trade Reports"
+    },
+    "poster": "/placeholder-poster.jpg",
+    "releaseDate": "2023-12-01"
+  }
+]
