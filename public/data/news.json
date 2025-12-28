@@ -1,0 +1,41 @@
+[
+  {
+    "id": "srk-dunki-announcement-2024",
+    "slug": "srk-dunki-announcement-2024",
+    "title": "Shah Rukh Khan's Next with Rajkumar Hirani Announced",
+    "category": "Production",
+    "excerpt": "After the massive success of Jawan and Pathaan, SRK announces his next project with acclaimed director Rajkumar Hirani.",
+    "content": "Shah Rukh Khan continues his dream run with the announcement of his collaboration with Rajkumar Hirani. The film, tentatively titled 'Dunki', is expected to be a social drama with Khan's trademark charm. This marks the first collaboration between the superstar and the director known for hits like 3 Idiots and PK.",
+    "author": "Editorial Team",
+    "publishedDate": "2024-04-15",
+    "imageUrl": "/placeholder-news.jpg",
+    "tags": ["Shah Rukh Khan", "Rajkumar Hirani", "Bollywood", "New Release"],
+    "source": "Press Release"
+  },
+  {
+    "id": "box-office-report-week-2024",
+    "slug": "box-office-report-week-2024",
+    "title": "Weekend Box Office: New Releases Face Tough Competition",
+    "category": "Box Office",
+    "excerpt": "This weekend's new releases struggle to make an impact as holdovers continue their strong run.",
+    "content": "The box office saw moderate activity this weekend with new releases facing stiff competition from established films. While the newcomers managed decent openings, they couldn't match the sustained performance of last week's hits. Industry analysts predict a more competitive landscape in the coming weeks.",
+    "author": "Box Office Team",
+    "publishedDate": "2024-12-20",
+    "imageUrl": "/placeholder-news.jpg",
+    "tags": ["Box Office", "Weekend Report", "Bollywood"],
+    "source": "Editorial Analysis"
+  },
+  {
+    "id": "filmfare-awards-2024-nominations",
+    "slug": "filmfare-awards-2024-nominations",
+    "title": "Filmfare Awards 2024: Complete Nominations List",
+    "category": "Gossip",
+    "excerpt": "The prestigious Filmfare Awards announce nominations with several surprises and notable snubs.",
+    "content": "The 69th Filmfare Awards nominations were announced today, with Jawan and Animal leading the pack with 12 and 10 nominations respectively. Shah Rukh Khan receives dual nominations for Best Actor, while several critically acclaimed performances find recognition. The ceremony is scheduled for February 2024.",
+    "author": "Awards Desk",
+    "publishedDate": "2024-01-10",
+    "imageUrl": "/placeholder-news.jpg",
+    "tags": ["Filmfare", "Awards", "Nominations", "Bollywood"],
+    "source": "Filmfare Official"
+  }
+]
